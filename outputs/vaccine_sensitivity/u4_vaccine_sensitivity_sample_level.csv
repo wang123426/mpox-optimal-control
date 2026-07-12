@@ -1,0 +1,9 @@
+vaccine_effectiveness,immune_delay_days,delay_enabled,no_control_infections,best_avoid_scheme,best_avoid_single_scheme,best_avoid_dual_scheme,best_avoid_triple_scheme,quadruple_is_best_avoid,u1_is_best_avoid_single,u1u4_is_best_avoid_dual,u1u3u4_is_best_avoid_triple,best_efficiency_scheme,converged_all
+0.7,0,False,6331.030387992929,u1+u2+u3+u4,u1,u1+u3,u1+u3+u4,True,True,False,True,u1,True
+0.7,14,True,6331.030387992929,u1+u2+u3+u4,u1,u1+u3,u1+u2+u3,True,True,False,False,u1,True
+0.8,0,False,6331.030387992929,u1+u2+u3+u4,u1,u1+u3,u1+u3+u4,True,True,False,True,u1,True
+0.8,14,True,6331.030387992929,u1+u2+u3+u4,u1,u1+u3,u1+u2+u3,True,True,False,False,u1,True
+0.9,0,False,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.9,14,True,6331.030387992929,u1+u2+u3+u4,u1,u1+u3,u1+u2+u3,True,True,False,False,u1,True
+1.0,0,False,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+1.0,14,True,6331.030387992929,u1+u2+u3+u4,u1,u1+u3,u1+u3+u4,True,True,False,True,u1,True

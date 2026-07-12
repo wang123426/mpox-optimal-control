@@ -1,0 +1,5 @@
+conclusion,criterion,n_true,n_valid_samples,proportion_percent
+Quadruple control was best among all 15 schemes,"best_avoid_scheme == ""u1,u2,u3,u4""",126,126,100.0
+u1 was best among single-control schemes,"best_avoid_single_scheme == ""u1""",126,126,100.0
+u1+u4 was best among dual-control schemes,"best_avoid_dual_scheme == ""u1,u4""",117,126,92.85714285714286
+u1+u3+u4 was best among triple-control schemes,"best_avoid_triple_scheme == ""u1,u3,u4""",126,126,100.0

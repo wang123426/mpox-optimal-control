@@ -1,0 +1,13 @@
+u1_upper_bound,C1,no_control_infections,best_avoid_scheme,best_avoid_single_scheme,best_avoid_dual_scheme,best_avoid_triple_scheme,quadruple_is_best_avoid,u1_is_best_avoid_single,u1u4_is_best_avoid_dual,u1u3u4_is_best_avoid_triple,best_efficiency_scheme,converged_all
+0.5,40,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.5,50,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.5,60,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.6,40,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.6,50,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.6,60,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.7,40,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.7,50,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.7,60,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u3,True
+0.8,40,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u1,True
+0.8,50,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u3,True
+0.8,60,6331.030387992929,u1+u2+u3+u4,u1,u1+u4,u1+u3+u4,True,True,True,True,u3,True
